@@ -136,3 +136,10 @@ pytest -v
 The AI Resume Analyzer demonstrates resume processing, structured information extraction, skill matching, scoring, and explainable results.
 
 It is intended to assist human reviewers rather than replace human recruitment decisions.
+
+## 11. Future Improvements
+
+- Improve resume parsing accuracy.
+- Support additional resume formats.
+- Add more fairness evaluation tests.
+- Improve matching explanations.
